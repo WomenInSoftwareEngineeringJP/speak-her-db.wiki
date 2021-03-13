@@ -26,7 +26,7 @@ You can find the relevant code under /web/src/i18n:
  +- i18n.js 
 ```
 
-`i18n.js` contains the configuration for Vue-i18n. It's imported by `main.js` and passed into the Vue instance. Under `locales`, we see the translation files. These are in [JSON](https://www.json.org/json-en.html) format of translation keys and values. The two-letter codes come from [ISO-639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes).
+`i18n.js` contains the configuration for Vue-i18n. It's imported by `main.js` and passed into the Vue instance. Under `locales`, we see the translation files. These are in [JSON](https://www.json.org/json-en.html) format of translation keys and values. The two-letter codes (`en`, `ja`) come from [ISO-639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes).
 
 ### Example of translation keys
 For instance, here are the keys and values for the 404 Not Found Page in English:
