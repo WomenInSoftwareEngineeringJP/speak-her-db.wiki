@@ -22,7 +22,7 @@ Our site targets an international audience, with initial versions in English and
 
 The locale files are stored as JSON with names such as `en.json` and `ja.json`
 
-Read more about how localization works on the i18n page
+Read more about how localization works on the [i18n page](https://github.com/WWCodeTokyo/speak-her-db/wiki/Internationalization-(i18n)).
 
 ### Vuetify
 
@@ -35,7 +35,7 @@ For privacy and security reasons, the production configurations are only accessi
 
 ## Netlify
 
-Netlify hosts our website, and performs some functionality.
+[Netlify](https://www.netlify.com/) hosts our website [https://speakher.jp](https://speakher.jp), and performs some basic functionality.
 
 ### Netlify Forms
 We use forms to collect data for speaker nominations as well as message requests.
