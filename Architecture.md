@@ -11,11 +11,18 @@ Our initial architecture is "serverless", meaning we rely on cloud tools such as
 This site is built using the [Vue.js framework](https://vuejs.org/). Under the hood, Vue uses [Webpack](https://webpack.js.org/), [Babel](https://babeljs.io/), and [JavaScript](https://www.javascript.com/).
 
 ### Vuelidate
-[Vuelidate](https://vuelidate.js.org/) is a library we use to perform validations, e.g. making sure that the user enters sensible inputs. Read the docs here: 
+[Vuelidate](https://vuelidate.js.org/) is a library we use to perform validations, e.g. making sure that the user enters sensible inputs. 
+
+
+Here's a [short article about how we wrote a custom validator for Japanese](https://medium.com/@annkilzer/validating-japanese-input-with-vuelidate-and-vue-js-ccdb91d70d36).
 
 ### Vue-i18n
 
-Our site targets an international audience, with initial versions in English and Japanese. The software nickname i18n is a shorthand for "internationalization". We use the [Vue-i18n library](https://kazupon.github.io/vue-i18n/) to handle various translations of our site.
+Our site targets an international audience, with initial versions in English and Japanese. The term ["i18n"](https://en.wikipedia.org/wiki/Internationalization_and_localization) is a shorthand for "internationalization". We use the [Vue-i18n library](https://kazupon.github.io/vue-i18n/) to handle various translations of our site.
+
+The locale files are stored as JSON with names such as `en.json` and `ja.json`
+
+Read more about how localization works on the i18n page
 
 ### Vuetify
 
