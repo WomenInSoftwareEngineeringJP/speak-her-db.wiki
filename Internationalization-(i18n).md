@@ -12,6 +12,8 @@ We are open to supporting other languages if there is translation support and in
 
 # Technical Implementation
 
+## Vue-i18n Basics
+
 Translations are configured using [Vue-i18n](https://kazupon.github.io/vue-i18n/introduction.html).
 
 You can find the relevant code under /web/src/i18n:
@@ -24,9 +26,9 @@ You can find the relevant code under /web/src/i18n:
  +- i18n.js 
 ```
 
-`i18n.js` contains the configuration for Vue-i18n. It's imported by `main.js` and passed into the Vue instance. Under `locales`, we see the translation files. These are in [JSON](https://www.json.org/json-en.html) format of translation keys and values. 
+`i18n.js` contains the configuration for Vue-i18n. It's imported by `main.js` and passed into the Vue instance. Under `locales`, we see the translation files. These are in [JSON](https://www.json.org/json-en.html) format of translation keys and values. The two-letter codes come from [ISO-639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes).
 
-## Example of translation keys
+### Example of translation keys
 For instance, here are the keys and values for the 404 Not Found Page in English:
 ```
 "404": {
@@ -59,7 +61,7 @@ Now let's take a look at `web/src/views/NotFound404.vue`. Notice the `$t` functi
 ```
 When the browser renders the page, the user sees real text rather than variables.
 
-## Fallback
+### Fallback
 
 The "fallback" language is English. This means if a translation key is missing from the ja.json file, the English translation will be shown instead. For coding new features, it's okay to just add the English key. Please add a follow-up issue to add the missing translation, and we'll get a volunteer to help out.
 
@@ -67,14 +69,14 @@ The "fallback" language is English. This means if a translation key is missing f
  
 We use an [eslint plugin(https://eslint-plugin-vue-i18n.intlify.dev/) to avoid adding raw text (e.g. text without a provided translation) to the document.
 
-## Changing the locale
+## Locale Switcher
 
 The component for changing the locale is in `web/src/components/LocaleSwitcher.vue`. It is currently a toggle because we support two languages. If we add a third, we may need to redesign it to a drop-down.
 
 It is not good UX to guess the user's locale based on IP address location. If we'd like to infer the user's preferences, it's possible to get this information from the browser header.
 
 
-## Remembering the user's choice
+### Remembering the user's choice
 
 If we refresh the page, the Vue instance would be recreated, and defaults reset. This wouldn't make for a good user experience, so we cache the user's choice in local storage. This logic is in `web/src/components/LocaleSwitcher.vue`
 
