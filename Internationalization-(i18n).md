@@ -63,11 +63,11 @@ When the browser renders the page, the user sees real text rather than variables
 
 ### Fallback
 
-The "fallback" language is English. This means if a translation key is missing from the ja.json file, the English translation will be shown instead. For coding new features, it's okay to just add the English key. Please add a follow-up issue to add the missing translation, and we'll get a volunteer to help out.
+The "fallback" language is English. This means if a translation key is missing from the `ja.json` file, the English translation will be shown instead. For coding new features, it's okay to just add the English key. Please add a follow-up issue to add the missing translation, and we'll get a volunteer to help out.
 
 ### Eslint plugin for vue-i18n
  
-We use an [eslint plugin(https://eslint-plugin-vue-i18n.intlify.dev/) to avoid adding raw text (e.g. text without a provided translation) to the document.
+We use an [eslint plugin(https://eslint-plugin-vue-i18n.intlify.dev/) to avoid adding raw text (e.g. text without a provided translation) to the document. You may notice these errors or warnings when coding. 
 
 ## Locale Switcher
 
