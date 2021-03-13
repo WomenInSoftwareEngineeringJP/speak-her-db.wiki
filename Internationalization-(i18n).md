@@ -61,7 +61,7 @@ When the browser renders the page, the user sees real text rather than variables
 
 ## Fallback
 
-The "fallback" language is English. 
+The "fallback" language is English. This means if a translation key is missing from the ja.json file, the English translation will be shown instead. For coding new features, it's okay to just add the English key. Please add a follow-up issue to add the missing translation, and we'll get a volunteer to help out.
 
 ### Eslint plugin for vue-i18n
  
@@ -83,4 +83,4 @@ If we refresh the page, the Vue instance would be recreated, and defaults reset.
 
 We welcome contributions from fluent or native-level speakers, regardless of technical skill. 
 
-Notes on how to contribute are coming soon!
+Notes on how to contribute are coming soon! In the meantime, please add a comment or get in touch. Thanks!
