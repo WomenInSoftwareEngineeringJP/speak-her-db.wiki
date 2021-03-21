@@ -27,13 +27,13 @@ Drivers:
 Great progress and the ticket is mostly done! It would be amazing if someone would like to drive it over the finish line. Let me know if I can help! -- Ann
 
 
-### Feb 2021
+### Feb 13, 2021
 
 Ticket: https://github.com/WWCodeTokyo/speak-her-db/issues/120
 Facilitator: @ann-kilzer
 
 Drivers:
-1. @WorksOfGenius
+1. @BackIntoTheGame
 2. @tabohulu: https://github.com/tabohulu/speak-her-db/tree/driver2
 3. S. (I forgot to record her github username, and will mask the identity for privacy reasons)
 
