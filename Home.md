@@ -9,6 +9,5 @@ See the [contributing guidelines](https://github.com/WWCodeTokyo/speak-her-db/bl
 
 Women Who Code Tokyo has been using this codebase as a teaching tool for our Mob Programming Sessions.
 
-Here are some previous events:
-https://www.meetup.com/Women-Who-Code-Tokyo/events/276751657/
+See more at [this page](https://github.com/WWCodeTokyo/speak-her-db/wiki/Mob-Programming-Notes)
 
