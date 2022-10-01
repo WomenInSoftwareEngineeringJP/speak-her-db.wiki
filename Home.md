@@ -4,6 +4,10 @@
 
 See the [contributing guidelines](https://github.com/WWCodeTokyo/speak-her-db/blob/master/CONTRIBUTING.md) here.
 
+## Code Structure
+
+Check the menu at the right to learn about Architecture, Internationalization, and other topics.
+
 
 ## Mob Programming
 
